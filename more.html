@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<!-- 단축키 link:css -->
+		<link rel="stylesheet" href="css/styles.css" />
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>More Page</title>
+	</head>
+	<body>
+		<div class="status-bar">
+			<div class="status-bar__column">
+				<span>No Service</span>
+				<!-- Wi-Fi Icon -->
+				<i class="fas fa-wifi"></i>
+			</div>
+			<div class="status-bar__column">
+				<span>11:04</span>
+			</div>
+			<div class="status-bar__column">
+				<span>100%</span>
+				<!-- Battery Icon -->
+				<i class="fas fa-battery-full"></i>
+				<!-- Lightning Icon -->
+				<i class="fas fa-bolt"></i>
+			</div>
+		</div>
+
+		<header class="screen-header more-header">
+			<h1 class="screen-header__title">More</h1>
+			<div class="screen-header__icons">
+				<span><i class="fas fa-search fa-lg"></i></span>
+				<span><i class="fas fa-music fa-lg"></i></span>
+				<span>
+					<a href="settings.html"><i class="fas fa-cog fa-lg"></i></a>
+				</span>
+				<span class="screen-header__ellipsis"></span>
+			</div>
+		</header>
+		<main class="main-screen more-screen">
+			<div class="user-component">
+				<!-- First column -->
+				<div class="user-component__column">
+					<img
+						src="https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA1MzFfODEg%2FMDAxNjg1NTA4OTkwNzUz.T_i-lkS0hy_tcrJhzDCOI7fq7iNvq_OnKfPBFeGyiN8g.Was3fiuWZrGQ7DTr4SBJbqNmd9hmKtOrOwxegb5rzl4g.JPEG.theice22%2F%25C4%25F5%25C4%25AB1.jpg&type=sc960_832"
+						class="user-component__avatar user-component__avatar__xl"
+					/>
+					<div class="user-component__text">
+						<h4 class="user-component__title">Myung</h4>
+						<h6 class="user-component__subtitle">
+							+ 000 111 2222
+							<i class="fas fa-exclamation-circle fa-lg"></i>
+						</h6>
+					</div>
+				</div>
+				<!-- Second column -->
+				<div class="user-component__column">
+					<i class="far fa-comment-alt fa-2x"></i>
+				</div>
+			</div>
+
+			<div class="icon-row">
+				<div class="icon-row__icon">
+					<i class="fa-solid fa-gear"></i>
+					<span>Settings</span>
+				</div>
+                <div class="icon-row__icon">
+					<i class="fa-solid fa-circle-user"></i>
+					<span>Account</span>
+				</div>
+				<div class="icon-row__icon">
+					<i class="far fa-hdd"></i>
+					<span>Talk Drive</span>
+				</div>
+				<div class="icon-row__icon">
+					<i class="fas fa-brush"></i>
+					<span>Themes</span>
+				</div>
+			</div>
+			<div class="icon-row">
+				<div class="icon-row__icon">
+					<i class="far fa-calendar-check"></i>
+					<span>Calendar</span>
+				</div>
+				<div class="icon-row__icon">
+					<i class="far fa-hdd"></i>
+					<span>Talk Drive</span>
+				</div>
+                <div class="icon-row__icon">
+					<i class="far fa-smile"></i>
+					<span>Emoticons</span>
+				</div>
+                <div class="icon-row__icon">
+					<i class="fa-solid fa-gift"></i>
+					<span>Gifts</span>
+				</div>
+			</div>
+
+			<div class="more-suggestions">
+				<h4 class="more-suggestions__title">Suggestions</h4>
+				<div class="more-suggestions__icons">
+					<div class="more-suggestions__icon">
+						<div class="more-suggestions__icon-image">
+							<i class="fas fa-quote-right fa-2x"></i>
+						</div>
+						<span class="more-suggestion__icon-text">Kokoa Story</span>
+					</div>
+					<div class="more-suggestions__icon">
+						<div class="more-suggestion__icon-image">
+							<i class="fas fa-users fa-2x"></i>
+						</div>
+						<span class="more-suggestions__icon-text">Kokoa Friends</span>
+					</div>
+					<div class="more-suggestions__icon">
+						<div class="more-suggestions__icon-image">
+							<i class="fas fa-gamepad fa-2x"></i>
+						</div>
+						<span class="more-suggestions__icon-text">Friends Game</span>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<nav class="nav">
+			<ul class="nav__list">
+				<li class="nav__btn">
+					<a class="nav__link" href="friends.html">
+						<i class="far fa-user fa-2x"></i>
+					</a>
+				</li>
+				<li class="nav__btn">
+					<a class="nav__link" href="chats.html">
+						<span class="nav__notification badge">1</span>
+						<i class="far fa-comment fa-2x"></i>
+					</a>
+				</li>
+				<li class="nav__btn">
+					<a class="nav__link" href="find.html">
+						<i class="fas fa-search fa-2x"></i>
+					</a>
+				</li>
+				<li class="nav__btn">
+					<a class="nav__link active" href="more.html">
+						<span class="nav__ellipsis"></span>
+						<i class="fas fa-ellipsis-h fa-2x"></i>
+					</a>
+				</li>
+			</ul>
+		</nav>
+
+		<div id="no-mobile">
+			<span>Your screen is too big :-(</span>
+		</div>
+
+		<script src="https://kit.fontawesome.com/741346e156.js" crossorigin="anonymous"></script>
+	</body>
+</html>

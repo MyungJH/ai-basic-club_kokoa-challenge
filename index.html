@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<!-- 단축키 link:css -->
+		<link rel="stylesheet" href="css/styles.css" />
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>LogIn Page</title>
+	</head>
+	<body>
+		<div class="status-bar">
+			<div class="status-bar__column">
+				<span>No Service</span>
+				<!-- Wi-Fi Icon -->
+				<i class="fas fa-wifi"></i>
+			</div>
+			<div class="status-bar__column">
+				<span>11:04</span>
+			</div>
+			<div class="status-bar__column">
+				<span>100%</span>
+				<!-- Battery Icon -->
+				<i class="fas fa-battery-full"></i>
+				<!-- Lightning Icon -->
+				<i class="fas fa-bolt"></i>
+			</div>
+		</div>
+
+		<header class="welcome-header">
+			<h1 class="welcome-header__title">Welcome to my Kokoa Talk</h1>
+			<p class="welcome-header__text">
+				If you have a Kokoa Account, log in with your email.
+			</p>
+		</header>
+
+		<form action="friends.html" method="get" id="login-form">
+			<input name="username" type="email" placeholder="Email" required/>
+			<input name="password" type="password" placeholder="Password" required />
+			<input type="submit" value="Log In" />
+			<a href="#">Find Kokoa Account or Password</a>
+		</form>
+
+		<div id="no-mobile">
+			<span>Your screen is too big :-(</span>
+		</div>
+
+		<script src="https://kit.fontawesome.com/741346e156.js" crossorigin="anonymous"></script>
+	</body>
+</html>
